@@ -78,7 +78,6 @@ The module includes an optimized `gps.conf` with:
 ## Known Issues
 
 - **Auto-boot not working on SukiSU:** The `service.sh` script doesn't auto-run at boot on some SukiSU setups, despite working on standard KernelSU. Workaround: use Action button after each reboot.
-- **XTRA servers unchanged:** Qualcomm's XTRA servers (for satellite almanac data) are unchanged as no privacy proxy exists for this service.
 
 ## Credits & Inspiration
 
